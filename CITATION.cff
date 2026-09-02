@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use the event dataset or the point-in-time CIK-to-ticker map, please cite this repository."
+title: "edgar-distress: seven public alt-data signals, pre-registered and adversarially audited; one survived, with an asterisk"
+type: dataset
+version: 0.2.0
+date-released: 2026-09-02
+license: MIT
+repository-code: "https://github.com/akadigari/edgar-distress"
+authors:
+  - family-names: Kadigari
+    given-names: Ayush
+abstract: >-
+  Seven public alternative-data trading signals tested under pre-registered
+  thresholds with adversarial audits, eight tests in all. Seven failed their
+  gates as written. The eighth, the third registration of the SEC distress-
+  filing drift (NT 10-K, NT 10-Q, 8-K Items 4.02 and 1.03) with a liquidity
+  floor and a median estimand, passed: n 1,670, pooled 60-trading-day median
+  abnormal return vs IWM -9.75% (sign-test p 4.6e-35, bootstrap 95% CI
+  -11.17% to -8.23%), 2026 confirmation median -21.72% (n 171). The pass
+  carries a seen-data asterisk (the estimand was chosen after the prior
+  study's medians were known), a residual upward bias from unpriceable
+  delisted names, and an audit that removed a look-ahead bug in the
+  eligibility floor (unaudited -12.74%, n 1,941). Also shipped: a dataset of
+  17,383 SEC EDGAR distress filings (2019 to 2025) mapped to tickers with a
+  point-in-time CIK-to-ticker map built from Wayback Machine captures of the
+  SEC's company_tickers.json, and the pre-registration for a forward ledger.
+keywords:
+  - sec-edgar
+  - event-study
+  - alternative-data
+  - pre-registration
+  - point-in-time
+  - distress-filings
+references:
+  - type: article
+    authors:
+      - family-names: Bartov
+        given-names: Eli
+      - family-names: Konchitchki
+        given-names: Yaniv
+    title: "SEC Filings, Regulatory Deadlines, and Capital Market Consequences"
+    journal: "Accounting Horizons"
+    volume: 31
+    issue: 4
+    start: 109
+    end: 131
+    year: 2017
+    doi: 10.2308/acch-51887

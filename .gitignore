@@ -1,0 +1,20 @@
+# secrets and local env
+.env
+.env.*
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# raw response caches are never committed (hashes are stamped in study outputs)
+cache/
+*.log

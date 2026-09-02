@@ -1,0 +1,72 @@
+{
+  "raw_insample": 19735,
+  "raw_2026": 1274,
+  "mapped_insample": 17687,
+  "mapped_2026": 1163,
+  "coverage_insample": {
+    "1.03": {
+      "total": 828,
+      "mapped": 778,
+      "share": 0.94
+    },
+    "4.02": {
+      "total": 2050,
+      "mapped": 1992,
+      "share": 0.972
+    },
+    "NT": {
+      "total": 16857,
+      "mapped": 14917,
+      "share": 0.885
+    }
+  },
+  "coverage_2026": {
+    "1.03": {
+      "total": 46,
+      "mapped": 44,
+      "share": 0.957
+    },
+    "4.02": {
+      "total": 79,
+      "mapped": 78,
+      "share": 0.987
+    },
+    "NT": {
+      "total": 1149,
+      "mapped": 1041,
+      "share": 0.906
+    }
+  },
+  "mapping_source_counts": {
+    "current": 644,
+    "wayback": 18169,
+    "ixbrl": 37
+  },
+  "ixbrl_attempted": 400,
+  "ixbrl_hits": 37,
+  "eligible_after_overlap": 17383,
+  "eligible_2026_after_overlap": 1154,
+  "sampled": 800,
+  "by_form_eligible": {
+    "8-K [1.03]": 641,
+    "8-K [4.02]": 1851,
+    "8-K/A [1.03]": 5,
+    "8-K/A [4.02]": 31,
+    "NT 10-K": 5229,
+    "NT 10-Q": 9626
+  },
+  "by_form_sampled": {
+    "8-K [1.03]": 29,
+    "8-K [4.02]": 83,
+    "8-K/A [4.02]": 2,
+    "NT 10-K": 260,
+    "NT 10-Q": 426
+  },
+  "by_form_2026": {
+    "8-K [1.03]": 40,
+    "8-K [4.02]": 74,
+    "NT 10-K": 475,
+    "NT 10-Q": 565
+  },
+  "tickers_sampled": 717
+}

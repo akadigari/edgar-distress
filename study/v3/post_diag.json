@@ -1,0 +1,90 @@
+{
+ "sums": {
+  "input": 17383,
+  "population": 1670,
+  "excluded": 15713,
+  "total": 17383,
+  "ids_identical": true,
+  "by_category": {
+   "non_population_no_price_data": 9798,
+   "non_population_floor": 5274,
+   "data_integrity": 545,
+   "measurement_failure": 96
+  },
+  "by_reason": {
+   "floor:close0_lt_1usd": 450,
+   "floor:close0_lt_1usd+median_dollar_vol_lt_100k": 3262,
+   "floor:median_dollar_vol_lt_100k": 1259,
+   "floor:pre_traded_days_lt_5": 7,
+   "floor:pre_traded_days_lt_5+close0_lt_1usd": 2,
+   "floor:pre_traded_days_lt_5+close0_lt_1usd+median_dollar_vol_lt_100k": 196,
+   "floor:pre_traded_days_lt_5+median_dollar_vol_lt_100k": 98,
+   "no_data": 7514,
+   "no_day0": 2246,
+   "no_traded_rows": 38,
+   "series_step_artifact": 263,
+   "ticker_identity_conflict": 282,
+   "window_beyond_data": 96
+  },
+  "delist_evidence_by_category": {
+   "non_population_floor": 215,
+   "non_population_no_price_data": 1287,
+   "data_integrity": 70,
+   "measurement_failure": 8
+  },
+  "transient_failures": 0
+ },
+ "no_day0_split": {
+  "series_ended_before_filing": 37,
+  "first_trade_more_than_5cd_after_filing": 2209,
+  "other": 0
+ },
+ "close_plus1_anchor": {
+  "n": 1670,
+  "median": -0.08148473170486625,
+  "neg": 1060,
+  "pos": 610,
+  "sign_p": 2.0817938335778456e-28
+ },
+ "boundary": {
+  "nominal_close0_lowest": [
+   "TISI 2022-05-11 nominal=1.0000 adj=10.0000 mdv=1,205,423 n_pre=21 gate=-0.2227 src=v1-nasdaq-cache",
+   "COSM 2023-11-14 nominal=1.0000 adj=1.0000 mdv=130,651 n_pre=21 gate=-0.3500 src=v1-nasdaq-cache",
+   "EONR 2024-11-15 nominal=1.0000 adj=1.0000 mdv=315,830 n_pre=22 gate=-0.3515 src=v1-nasdaq-cache",
+   "STAI 2025-05-15 nominal=1.0000 adj=20.0000 mdv=386,563 n_pre=21 gate=-0.6057 src=yahoo"
+  ],
+  "mdv_lowest": [
+   "HOVR 2024-04-15 nominal=2.3000 adj=2.3000 mdv=100,899 n_pre=19 gate=-0.8004 src=v1-nasdaq-cache",
+   "BRTX 2024-05-24 nominal=1.2900 adj=1.2900 mdv=101,897 n_pre=22 gate=+0.2608 src=v1-nasdaq-cache",
+   "CETY 2024-04-01 nominal=1.1599 adj=17.3991 mdv=102,165 n_pre=19 gate=+0.0915 src=v1-nasdaq-cache",
+   "FRD 2021-02-16 nominal=7.7200 adj=7.7200 mdv=102,350 n_pre=19 gate=+0.4142 src=nasdaq"
+  ],
+  "n_pre_lowest": [
+   "AREB 2025-01-15 nominal=2.1100 adj=2110000.0000 mdv=3,340,000 n_pre=5 gate=-0.8878 src=yahoo",
+   "JAGX 2021-11-15 nominal=1.6202 adj=6379388.2451 mdv=8,348,335 n_pre=6 gate=-0.5654 src=v1-nasdaq-cache",
+   "KXIN 2019-05-08 nominal=3.1594 adj=1279544.0944 mdv=4,081,584 n_pre=7 gate=+1.1991 src=v1-nasdaq-cache"
+  ]
+ },
+ "fresh_vs_cached_return": {
+  "checked": 1662,
+  "no_fresh": 3,
+  "mismatch_gt_5pct": [
+   [
+    "LVO",
+    "2023-08-15",
+    "nasdaq",
+    0.743,
+    0.689,
+    -0.16
+   ],
+   [
+    "GAME",
+    "2024-04-01",
+    "v1-nasdaq-cache",
+    0.745,
+    0.614,
+    -0.216
+   ]
+  ]
+ }
+}

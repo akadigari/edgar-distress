@@ -1,0 +1,75 @@
+{
+ "in_sample": {
+  "n_floor_population": 1670,
+  "median_0_60": -0.09752016085666476,
+  "sign_test": {
+   "neg": 1086,
+   "pos": 584,
+   "ties": 0,
+   "p": 4.6277718341548197e-35
+  },
+  "bootstrap_ci": [
+   -0.11169934111408464,
+   -0.08234043377184563
+  ],
+  "trimmed_mean_10pct": -0.10427799553515435,
+  "mean": -0.08131133500471249,
+  "yearly_medians": {
+   "2019": -0.02498427687025595,
+   "2020": 0.0064906965624722535,
+   "2021": -0.0803436305839641,
+   "2022": -0.11173232491197438,
+   "2023": -0.09078135674446575,
+   "2024": -0.12785476959294406,
+   "2025": -0.13638414114580721
+  },
+  "negative_median_years_of_7": 6,
+  "per_ticker_collapsed": {
+   "n_tickers": 809,
+   "median": -0.09078135674446575,
+   "neg": 546,
+   "pos": 263,
+   "p": 1.262848144450512e-23
+  },
+  "matches_results_json": {
+   "median": true,
+   "p": true,
+   "ci": true,
+   "neg_years": true,
+   "collapsed": true,
+   "trimmed": true
+  }
+ },
+ "confirmation_2026": {
+  "n": 171,
+  "median_0_60": -0.2171839453364952,
+  "sign_test": {
+   "neg": 126,
+   "pos": 45,
+   "ties": 0,
+   "p": 4.4877481307442774e-10
+  },
+  "bootstrap_ci": [
+   -0.3089403030233634,
+   -0.16301182133697567
+  ],
+  "per_ticker_collapsed_median": -0.21545389048991337,
+  "n_tickers": 139,
+  "matches_results_2026_json": true,
+  "pending_floor_passing_window_incomplete": 63,
+  "exclusions_by_category": {
+   "data_integrity": 7,
+   "measurement_failure": 116,
+   "non_population_floor": 323,
+   "non_population_no_price_data": 287,
+   "window_not_yet_complete": 250
+  }
+ },
+ "gate": {
+  "cond1_n_ge_300": true,
+  "cond2_median_sign_ci": true,
+  "cond3_neg_years_ge_5": true,
+  "cond4_2026_median_le_minus5": true,
+  "FULL_GATE_PASSED": true
+ }
+}

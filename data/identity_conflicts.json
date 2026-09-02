@@ -1,0 +1,868 @@
+{
+ "description": "Events dropped by the v2 ticker-identity guard (driftstudy.py guard B): the symbol the point-in-time map resolved for the filer maps to a DIFFERENT CIK in the live SEC company_tickers.json as of 2026-09-01, so the symbol was recycled and a price feed keyed on the symbol would return another company's prices. pit_map.lookup() flags these pairs; it does not suppress them.",
+ "live_file_checked": "https://www.sec.gov/files/company_tickers.json as of 2026-09-01",
+ "n_events": 82,
+ "n_events_in_sample": 80,
+ "n_events_2026": 2,
+ "n_pairs": 50,
+ "pairs": [
+  {
+   "cik": "1117171",
+   "ticker": "CBAT"
+  },
+  {
+   "cik": "1375063",
+   "ticker": "SES"
+  },
+  {
+   "cik": "1382574",
+   "ticker": "MEDS"
+  },
+  {
+   "cik": "1458891",
+   "ticker": "NE"
+  },
+  {
+   "cik": "1512077",
+   "ticker": "ENT"
+  },
+  {
+   "cik": "1584754",
+   "ticker": "AKTS"
+  },
+  {
+   "cik": "1606180",
+   "ticker": "AAC"
+  },
+  {
+   "cik": "1620280",
+   "ticker": "UNIT"
+  },
+  {
+   "cik": "1673481",
+   "ticker": "TDAC"
+  },
+  {
+   "cik": "1674440",
+   "ticker": "SLGB"
+  },
+  {
+   "cik": "1690769",
+   "ticker": "AMR"
+  },
+  {
+   "cik": "1735828",
+   "ticker": "LGCY"
+  },
+  {
+   "cik": "1744494",
+   "ticker": "AMCI"
+  },
+  {
+   "cik": "1777921",
+   "ticker": "APXT"
+  },
+  {
+   "cik": "1777946",
+   "ticker": "DFNS"
+  },
+  {
+   "cik": "1805385",
+   "ticker": "NHIC"
+  },
+  {
+   "cik": "1817640",
+   "ticker": "BREZ"
+  },
+  {
+   "cik": "1817944",
+   "ticker": "BLUW"
+  },
+  {
+   "cik": "1819496",
+   "ticker": "IGAC"
+  },
+  {
+   "cik": "1819498",
+   "ticker": "TWLV"
+  },
+  {
+   "cik": "1820852",
+   "ticker": "SEAH"
+  },
+  {
+   "cik": "1822219",
+   "ticker": "FMAC"
+  },
+  {
+   "cik": "1823466",
+   "ticker": "DSAC"
+  },
+  {
+   "cik": "1824502",
+   "ticker": "ACIC"
+  },
+  {
+   "cik": "1825024",
+   "ticker": "SPNV"
+  },
+  {
+   "cik": "1825413",
+   "ticker": "BIOT"
+  },
+  {
+   "cik": "1826011",
+   "ticker": "VII"
+  },
+  {
+   "cik": "1829432",
+   "ticker": "AAC"
+  },
+  {
+   "cik": "1829455",
+   "ticker": "HCIC"
+  },
+  {
+   "cik": "1831979",
+   "ticker": "GPAC"
+  },
+  {
+   "cik": "1832371",
+   "ticker": "VELO"
+  },
+  {
+   "cik": "1833908",
+   "ticker": "ALF"
+  },
+  {
+   "cik": "1836547",
+   "ticker": "ASPC"
+  },
+  {
+   "cik": "1838987",
+   "ticker": "FACT"
+  },
+  {
+   "cik": "1841800",
+   "ticker": "SWAG"
+  },
+  {
+   "cik": "1843724",
+   "ticker": "AMCI"
+  },
+  {
+   "cik": "1844817",
+   "ticker": "AACI"
+  },
+  {
+   "cik": "1844981",
+   "ticker": "APAC"
+  },
+  {
+   "cik": "1847064",
+   "ticker": "CLBR"
+  },
+  {
+   "cik": "1847513",
+   "ticker": "TRON"
+  },
+  {
+   "cik": "1847874",
+   "ticker": "FWAC"
+  },
+  {
+   "cik": "1853021",
+   "ticker": "MTAL"
+  },
+  {
+   "cik": "1863719",
+   "ticker": "MNTN"
+  },
+  {
+   "cik": "2006191",
+   "ticker": "LION"
+  },
+  {
+   "cik": "730255",
+   "ticker": "CAMP"
+  },
+  {
+   "cik": "748592",
+   "ticker": "BTX"
+  },
+  {
+   "cik": "862861",
+   "ticker": "ARCI"
+  },
+  {
+   "cik": "867773",
+   "ticker": "SPWR"
+  },
+  {
+   "cik": "884940",
+   "ticker": "SMRT"
+  },
+  {
+   "cik": "949721",
+   "ticker": "MRDN"
+  }
+ ],
+ "events": [
+  {
+   "cik": "1606180",
+   "ticker": "AAC",
+   "filing_date": "2019-03-19",
+   "form": "NT 10-K",
+   "adsh": "0001193125-19-079615",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1690769",
+   "ticker": "AMR",
+   "filing_date": "2019-05-13",
+   "form": "NT 10-Q",
+   "adsh": "0001690769-19-000041",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "949721",
+   "ticker": "MRDN",
+   "filing_date": "2019-05-16",
+   "form": "NT 10-Q",
+   "adsh": "0001213900-19-009016",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1735828",
+   "ticker": "LGCY",
+   "filing_date": "2019-06-21",
+   "form": "8-K [1.03]",
+   "adsh": "0001140361-19-011356",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "862861",
+   "ticker": "ARCI",
+   "filing_date": "2019-08-14",
+   "form": "NT 10-Q",
+   "adsh": "0001683168-19-002579",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1690769",
+   "ticker": "AMR",
+   "filing_date": "2019-09-12",
+   "form": "8-K [1.03]",
+   "adsh": "0001690769-19-000066",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1375063",
+   "ticker": "SES",
+   "filing_date": "2019-11-15",
+   "form": "NT 10-Q",
+   "adsh": "0001493152-19-017755",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1735828",
+   "ticker": "LGCY",
+   "filing_date": "2019-11-19",
+   "form": "8-K [1.03]",
+   "adsh": "0001140361-19-020949",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1117171",
+   "ticker": "CBAT",
+   "filing_date": "2020-06-29",
+   "form": "NT 10-Q",
+   "adsh": "0001213900-20-016057",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1512077",
+   "ticker": "ENT",
+   "filing_date": "2020-07-22",
+   "form": "8-K [1.03]",
+   "adsh": "0001193125-20-196910",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1458891",
+   "ticker": "NE",
+   "filing_date": "2020-07-31",
+   "form": "8-K [1.03]",
+   "adsh": "0001193125-20-205998",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "884940",
+   "ticker": "SMRT",
+   "filing_date": "2020-08-12",
+   "form": "8-K [1.03]",
+   "adsh": "0000884940-20-000026",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1744494",
+   "ticker": "AMCI",
+   "filing_date": "2020-11-09",
+   "form": "NT 10-Q",
+   "adsh": "0001140361-20-025028",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1674440",
+   "ticker": "SLGB",
+   "filing_date": "2021-03-16",
+   "form": "NT 10-Q",
+   "adsh": "0001493152-21-006088",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1817944",
+   "ticker": "BLUW",
+   "filing_date": "2021-03-31",
+   "form": "NT 10-K",
+   "adsh": "0001213900-21-019279",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1117171",
+   "ticker": "CBAT",
+   "filing_date": "2021-03-31",
+   "form": "NT 10-K",
+   "adsh": "0001213900-21-019017",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1824502",
+   "ticker": "ACIC",
+   "filing_date": "2021-05-11",
+   "form": "8-K [4.02]",
+   "adsh": "0001104659-21-064612",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1777946",
+   "ticker": "DFNS",
+   "filing_date": "2021-05-11",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-21-025503",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1777921",
+   "ticker": "APXT",
+   "filing_date": "2021-05-12",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-21-025801",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1805385",
+   "ticker": "NHIC",
+   "filing_date": "2021-05-12",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-21-025792",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1824502",
+   "ticker": "ACIC",
+   "filing_date": "2021-05-17",
+   "form": "NT 10-Q",
+   "adsh": "0001104659-21-068095",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1836547",
+   "ticker": "ASPC",
+   "filing_date": "2021-05-17",
+   "form": "NT 10-Q",
+   "adsh": "0001193125-21-163941",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1817944",
+   "ticker": "BLUW",
+   "filing_date": "2021-05-17",
+   "form": "NT 10-Q",
+   "adsh": "0001213900-21-027067",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1777921",
+   "ticker": "APXT",
+   "filing_date": "2021-05-18",
+   "form": "NT 10-Q",
+   "adsh": "0001213900-21-027585",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1825413",
+   "ticker": "BIOT",
+   "filing_date": "2021-05-18",
+   "form": "NT 10-Q",
+   "adsh": "0001213900-21-027430",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1817640",
+   "ticker": "BREZ",
+   "filing_date": "2021-05-18",
+   "form": "NT 10-Q",
+   "adsh": "0001564590-21-028633",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1819496",
+   "ticker": "IGAC",
+   "filing_date": "2021-05-20",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-21-028144",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1838987",
+   "ticker": "FACT",
+   "filing_date": "2021-05-24",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-21-028830",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1825024",
+   "ticker": "SPNV",
+   "filing_date": "2021-05-25",
+   "form": "8-K [4.02]",
+   "adsh": "0001193125-21-172473",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1822219",
+   "ticker": "FMAC",
+   "filing_date": "2021-05-27",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-21-029439",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1820852",
+   "ticker": "SEAH",
+   "filing_date": "2021-05-28",
+   "form": "8-K [4.02]",
+   "adsh": "0001140361-21-019257",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1826011",
+   "ticker": "VII",
+   "filing_date": "2021-05-28",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-21-029758",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1817640",
+   "ticker": "BREZ",
+   "filing_date": "2021-06-10",
+   "form": "8-K [4.02]",
+   "adsh": "0001564590-21-032459",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1673481",
+   "ticker": "TDAC",
+   "filing_date": "2021-06-21",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-21-033058",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1823466",
+   "ticker": "DSAC",
+   "filing_date": "2021-07-26",
+   "form": "8-K [4.02]",
+   "adsh": "0001104659-21-095851",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1843724",
+   "ticker": "AMCI",
+   "filing_date": "2021-11-15",
+   "form": "NT 10-Q",
+   "adsh": "0001104659-21-139238",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1825413",
+   "ticker": "BIOT",
+   "filing_date": "2021-11-15",
+   "form": "NT 10-Q",
+   "adsh": "0001213900-21-059493",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1817640",
+   "ticker": "BREZ",
+   "filing_date": "2021-11-15",
+   "form": "NT 10-Q",
+   "adsh": "0001564590-21-056976",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1833908",
+   "ticker": "ALF",
+   "filing_date": "2021-11-16",
+   "form": "NT 10-Q",
+   "adsh": "0001104659-21-139499",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1844981",
+   "ticker": "APAC",
+   "filing_date": "2021-11-16",
+   "form": "NT 10-Q",
+   "adsh": "0001104659-21-139742",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1847513",
+   "ticker": "TRON",
+   "filing_date": "2021-11-16",
+   "form": "NT 10-Q",
+   "adsh": "0001104659-21-139927",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1822219",
+   "ticker": "FMAC",
+   "filing_date": "2021-11-22",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-21-061175",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1844981",
+   "ticker": "APAC",
+   "filing_date": "2021-11-23",
+   "form": "8-K [4.02]",
+   "adsh": "0001104659-21-142713",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1831979",
+   "ticker": "GPAC",
+   "filing_date": "2021-11-23",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-21-061289",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1829455",
+   "ticker": "HCIC",
+   "filing_date": "2021-11-23",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-21-061653",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1823466",
+   "ticker": "DSAC",
+   "filing_date": "2021-11-24",
+   "form": "8-K [4.02]",
+   "adsh": "0001104659-21-143255",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1820852",
+   "ticker": "SEAH",
+   "filing_date": "2021-11-24",
+   "form": "8-K [4.02]",
+   "adsh": "0001140361-21-039365",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1847064",
+   "ticker": "CLBR",
+   "filing_date": "2021-11-29",
+   "form": "8-K [4.02]",
+   "adsh": "0001104659-21-144423",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1836547",
+   "ticker": "ASPC",
+   "filing_date": "2021-12-23",
+   "form": "8-K [4.02]",
+   "adsh": "0001193125-21-365905",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1829432",
+   "ticker": "AAC",
+   "filing_date": "2021-12-29",
+   "form": "8-K [4.02]",
+   "adsh": "0001628280-21-025656",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1817640",
+   "ticker": "BREZ",
+   "filing_date": "2022-01-14",
+   "form": "8-K [4.02]",
+   "adsh": "0001564590-22-001388",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1826011",
+   "ticker": "VII",
+   "filing_date": "2022-01-21",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-22-002984",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1844817",
+   "ticker": "AACI",
+   "filing_date": "2022-02-11",
+   "form": "8-K [4.02]",
+   "adsh": "0000950159-22-000060",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1841800",
+   "ticker": "SWAG",
+   "filing_date": "2022-02-14",
+   "form": "8-K [4.02]",
+   "adsh": "0001193125-22-041941",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1832371",
+   "ticker": "VELO",
+   "filing_date": "2022-02-18",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-22-008431",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1847874",
+   "ticker": "FWAC",
+   "filing_date": "2022-02-23",
+   "form": "8-K [4.02]",
+   "adsh": "0001104659-22-025974",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1817640",
+   "ticker": "BREZ",
+   "filing_date": "2022-03-10",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-22-011596",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1819498",
+   "ticker": "TWLV",
+   "filing_date": "2022-03-10",
+   "form": "8-K [4.02]",
+   "adsh": "0001213900-22-011609",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1833908",
+   "ticker": "ALF",
+   "filing_date": "2022-03-11",
+   "form": "8-K [4.02]",
+   "adsh": "0001104659-22-032975",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1844981",
+   "ticker": "APAC",
+   "filing_date": "2022-03-29",
+   "form": "NT 10-K",
+   "adsh": "0001104659-22-039306",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1117171",
+   "ticker": "CBAT",
+   "filing_date": "2022-03-31",
+   "form": "NT 10-K",
+   "adsh": "0001213900-22-016750",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1833908",
+   "ticker": "ALF",
+   "filing_date": "2022-04-01",
+   "form": "NT 10-K",
+   "adsh": "0001104659-22-041784",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1863719",
+   "ticker": "MNTN",
+   "filing_date": "2022-04-19",
+   "form": "8-K [4.02]",
+   "adsh": "0001193125-22-108296",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1833908",
+   "ticker": "ALF",
+   "filing_date": "2022-05-16",
+   "form": "NT 10-Q",
+   "adsh": "0001104659-22-060849",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1843724",
+   "ticker": "AMCI",
+   "filing_date": "2022-05-17",
+   "form": "NT 10-Q",
+   "adsh": "0001104659-22-061578",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "748592",
+   "ticker": "BTX",
+   "filing_date": "2022-05-17",
+   "form": "NT 10-Q",
+   "adsh": "0001140361-22-019614",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1117171",
+   "ticker": "CBAT",
+   "filing_date": "2022-05-17",
+   "form": "NT 10-Q",
+   "adsh": "0001213900-22-027432",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "748592",
+   "ticker": "BTX",
+   "filing_date": "2022-06-17",
+   "form": "8-K [4.02]",
+   "adsh": "0001140361-22-023519",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1853021",
+   "ticker": "MTAL",
+   "filing_date": "2022-08-16",
+   "form": "NT 10-Q",
+   "adsh": "0001104659-22-091518",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1117171",
+   "ticker": "CBAT",
+   "filing_date": "2023-03-31",
+   "form": "NT 10-K",
+   "adsh": "0001213900-23-025524",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1382574",
+   "ticker": "MEDS",
+   "filing_date": "2023-11-15",
+   "form": "NT 10-Q",
+   "adsh": "0001493152-23-041442",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1863719",
+   "ticker": "MNTN",
+   "filing_date": "2024-02-14",
+   "form": "8-K [4.02]",
+   "adsh": "0001104659-24-023971",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1844981",
+   "ticker": "APAC",
+   "filing_date": "2024-04-01",
+   "form": "NT 10-K",
+   "adsh": "0001104659-24-041894",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1117171",
+   "ticker": "CBAT",
+   "filing_date": "2024-05-10",
+   "form": "NT 10-Q",
+   "adsh": "0001213900-24-041756",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "730255",
+   "ticker": "CAMP",
+   "filing_date": "2024-05-30",
+   "form": "NT 10-K",
+   "adsh": "0000950170-24-066666",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "867773",
+   "ticker": "SPWR",
+   "filing_date": "2024-08-06",
+   "form": "8-K [1.03]",
+   "adsh": "0000867773-24-000086",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1844817",
+   "ticker": "AACI",
+   "filing_date": "2024-08-15",
+   "form": "NT 10-Q",
+   "adsh": "0001193125-24-201377",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "2006191",
+   "ticker": "LION",
+   "filing_date": "2024-10-15",
+   "form": "8-K [4.02]",
+   "adsh": "0001193125-24-237306",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1620280",
+   "ticker": "UNIT",
+   "filing_date": "2024-10-31",
+   "form": "8-K [4.02]",
+   "adsh": "0001104659-24-112863",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1584754",
+   "ticker": "AKTS",
+   "filing_date": "2024-12-16",
+   "form": "8-K [1.03]",
+   "adsh": "0001213900-24-109364",
+   "set": "in-sample 2019-2025"
+  },
+  {
+   "cik": "1117171",
+   "ticker": "CBAT",
+   "filing_date": "2026-03-16",
+   "form": "NT 10-K",
+   "adsh": "0001213900-26-028333",
+   "set": "confirmation 2026"
+  },
+  {
+   "cik": "1117171",
+   "ticker": "CBAT",
+   "filing_date": "2026-05-11",
+   "form": "NT 10-Q",
+   "adsh": "0001213900-26-054502",
+   "set": "confirmation 2026"
+  }
+ ]
+}
